@@ -1,0 +1,445 @@
+:root{--pink:#f48fb1;--dark:#d96f91;--pale:#fff0f4;--blue:#64b5f6;--green:#81c784;--cream:#fffaf2;--ink:#505158;--muted:#70747a;--shadow:0 8px 24px #463c3c14}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.7 "Nunito",sans-serif}
+a{color:inherit}.site-header{position:sticky;top:0;z-index:9;background:#fffffff7;box-shadow:0 3px 14px #0000000d}
+
+.nav-wrap{max-width:1150px;margin:auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:900;color:var(--dark);text-decoration:none;line-height:1.2}
+.brand small{display:block;color:var(--muted);font-size:.7rem}
+.nav-links{display:flex;gap:4px;flex-wrap:wrap}
+.nav-links a{padding:8px 12px;text-decoration:none;border-radius:22px;font-size:.88rem;font-weight:800}
+.nav-links a:hover,.nav-links a[aria-current=page]{background:#ffe4ec;color:#a94f70}.menu-toggle{display:none}
+.hero,.page-banner{padding:65px 20px;text-align:center;background:linear-gradient(130deg,#fff0e4,#fce4ed,#e6f4ff)}
+.hero{min-height:440px;display:grid;place-items:center;background-image:linear-gradient(#fff9,#fff9),url('https://images.unsplash.com/photo-1503454537195-1dc9d2c2b1e7?auto=format&fit=crop&w=1600&q=80');background-size:cover;background-position:center}
+.hero-inner{max-width:780px;padding:38px;background:#fffffff0;border-radius:28px;box-shadow:var(--shadow)}
+
+h1,h2{color:var(--dark);font-weight:900;line-height:1.2}
+.hero h1{font-size:clamp(2.3rem,5vw,4rem);margin:8px}
+.page-title{font-size:clamp(2rem,4vw,2.7rem);margin:8px}
+.hero p,.page-banner p{font-size:1.1rem;max-width:760px;margin:12px auto}
+.section{padding:60px 20px}.alt{background:linear-gradient(130deg,#fff4e6,#fce4ec,#eaf5ff)}
+.container{max-width:1100px;margin:auto}
+.heading{text-align:center;max-width:760px;margin:0 auto 32px}
+.heading p,.muted{color:var(--muted)}
+.grid{display:grid;gap:22px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:white;padding:25px;border-radius:22px;box-shadow:var(--shadow);height:100%}
+.card h3{font-weight:900;margin:8px 0}
+.icon{display:inline-grid;place-items:center;width:55px;height:55px;border-radius:18px;font-size:1.6rem}
+.pink{background:#fff0f4}
+.blue{background:#edf7ff}
+.green{background:#eff9ef}
+.yellow{background:#fff6e8}
+
+.btn{display:inline-block;background:var(--pink);color:white;text-decoration:none;border:0;border-radius:25px;padding:11px 22px;font:inherit;font-weight:900;cursor:pointer}
+.btn:hover{background:var(--dark)}
+.btn.bluebtn{background:var(--blue)}
+.pill{display:inline-block;background:#fff0f4;color:#a94f70;border-radius:20px;padding:4px 11px;font-size:.78rem;font-weight:900}
+.filter-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:25px}
+.filter-btn{border:2px solid #f4c8d5;background:white;color:#8b5368;border-radius:22px;padding:8px 13px;font:inherit;font-weight:800;cursor:pointer}
+.filter-btn.active,.filter-btn:hover{background:var(--pink);color:white}
+.activity-card[hidden]{display:none}
+.photo-card{padding:0;overflow:hidden}
+.photo-card img{width:100%;height:190px;object-fit:cover}
+.photo-body{padding:20px}
+.notice{background:#fff6e8;border-left:4px solid #ffcc80;padding:14px;border-radius:10px}
+.contact-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}
+.contact-line{margin:17px 0}
+.contact-line strong{display:block}label{display:block;font-weight:900;margin:12px 0 5px}input,textarea,select{width:100%;padding:12px;border:2px solid #f1d9e0;border-radius:12px;font:inherit;background:white}input:focus,textarea:focus,select:focus{outline:3px solid #fce0e9;border-color:var(--pink)}textarea{min-height:120px}
+.event-date{font-size:.85rem;color:var(--dark);font-weight:900}
+.site-footer{background:#f3aab9;color:white;text-align:center;padding:25px}
+.small{font-size:.85rem;color:var(--muted)}
+
+@media(max-width:850px){.four{grid-template-columns:repeat(2,1fr)}
+.three{grid-template-columns:repeat(2,1fr)}}
+
+@media(max-width:650px){.nav-wrap{flex-wrap:wrap}
+.menu-toggle{display:block;border:0;border-radius:18px;padding:9px 13px;background:#fff0f4;color:var(--dark);font:inherit;font-weight:900}
+.nav-links{display:none;width:100%;flex-direction:column}
+.nav-links.open{display:flex}
+.two,.three,.four,.contact-layout{grid-template-columns:1fr}
+.section{padding:42px 15px}
+.hero{padding:25px 15px}
+.hero-inner{padding:25px}}
+
+
+
+
+/* PHOTO GALLERY WITHIN HOME PAGE */
+.carousel {
+    position: relative;
+    width: 100%;
+    margin: 20px 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.carousel-images {
+    width: 100%;
+}
+
+.carousel-images img {
+    display: none !important;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.carousel-images img.active {
+    display: block !important;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    color: #d47b83;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.carousel-btn.prev {
+    left: 8px;
+}
+
+.carousel-btn.next {
+    right: 8px;
+}
+
+
+
+
+
+
+/* HOME PAGE BACKGROUND PHOTO*/
+.hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("https://img.magnific.com/free-photo/classroom-kindergarten-interior-design_53876-144952.jpg?semt=ais_hybrid&w=740&q=80");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 60px 20px;
+}
+
+.hero-inner {
+    max-width: 850px;
+    color: pink;
+}
+
+.hero h1 {
+    color: pink;
+    font-size: 48px;
+}
+
+.hero p {
+    color: pink;
+    font-size: 18px;
+}
+
+
+
+
+/* ABOUT US PAGE BACKGROUND PHOTO*/
+.page-banner {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("https://static.vecteezy.com/system/resources/thumbnails/078/214/569/small/bright-and-colorful-preschool-classroom-with-toys-and-artwork-photo.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 350px;
+    padding: 80px 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.page-banner h1,
+.page-banner p {
+    color: pink;
+    max-width: 800px;
+}
+
+.page-banner p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+/* ACTIVITIES PAGE BACKGROUND PHOTO*/
+.page-banner {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("https://png.pngtree.com/thumb_back/fh260/background/20251127/pngtree-diverse-toddlers-engaged-in-sensory-play-activities-at-a-daycare-center-image_20633215.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 350px;
+    padding: 80px 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.page-banner h1,
+.page-banner p {
+    color: white;
+    max-width: 800px;
+}
+
+.page-banner p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+
+/* MEET OUR TEAM SECTION */
+
+.team-section {
+    padding: 50px 8%;
+    text-align: center;
+    background-color: #fff8f2;
+}
+
+.team-section h2 {
+    color: #d47b83;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.team-intro {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.team-card {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.team-card img {
+    width: 40%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.team-info {
+    padding: 20px;
+}
+
+.team-info h3 {
+    color: #d47b83;
+    margin-bottom: 5px;
+}
+
+.team-info h4 {
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.team-info p {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* MOBILE VERSION */
+
+@media (max-width: 700px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-card {
+        flex-direction: column;
+    }
+
+    .team-card img {
+        width: 100%;
+        height: 220px;
+    }
+}
+
+
+
+
+
+/* DARK MODE */
+
+body.dark-mode {
+    background: #222222;
+    color: #f5f5f5;
+}
+
+body.dark-mode .site-header,
+body.dark-mode .site-footer {
+    background: #333333;
+    color: white;
+}
+
+body.dark-mode .card,
+body.dark-mode .team-section {
+    background: #333333;
+    color: white;
+}
+
+body.dark-mode .section,
+body.dark-mode .section.alt {
+    background: #292929;
+    color: white;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p {
+    color: #f5f5f5;
+}
+
+body.dark-mode .hero-inner {
+    background: #333333ef;
+    color: white;
+}
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background: #444444;
+    color: white;
+    border-color: #777777;
+}
+
+body.dark-mode .brand,
+body.dark-mode .nav-links a {
+    color: #f5c6cb;
+}
+
+body.dark-mode .nav-links a:hover,
+body.dark-mode .nav-links a[aria-current="page"] {
+    background: #555555;
+}
+
+
+/* FLOATING ACCESSIBILITY BUBBLE */
+
+#accessibility-widget {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 999999;
+}
+
+#accessibility-toggle {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 3px solid white;
+    background: #d47b83;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,.3);
+}
+
+#accessibility-toggle:hover {
+    transform: scale(1.1);
+}
+
+#accessibility-menu {
+    position: absolute;
+    right: 0;
+    bottom: 70px;
+    width: 245px;
+    padding: 18px;
+    background: white;
+    color: #333;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.2);
+}
+
+#accessibility-menu[hidden] {
+    display: none;
+}
+
+#accessibility-menu h3 {
+    margin-top: 0;
+    color: #b85f6b;
+}
+
+.accessibility-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.accessibility-option button {
+    background: #d47b83;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 7px 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 500px) {
+    #accessibility-widget {
+        right: 12px;
+        bottom: 12px;
+    }
+}

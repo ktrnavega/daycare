@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="News & Events - Belfast Mums and Tots">
+
+<!-- TITLE -->
+
+<title>News & Events | Belfast Mums and Tots</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<!-- ICON/ LOGO -->
+
+<body>
+<header class="site-header">
+<div class="nav-wrap">
+<a class="brand" href="index.html">Belfast Mums and Tots<small>Play • Learn • Grow</small></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" onclick="const n=document.getElementById('main-nav');const o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰ Menu</button>
+
+<!-- NAVIGATION BAR -->
+
+<nav class="nav-links" id="main-nav" aria-label="Main navigation">
+<a href="index.html" >Home</a>
+<a href="aboutus.html" >About Us</a>
+<a href="activities.html" >Activities</a>
+<a href="services.html" >Services</a>
+<a href="news.html" aria-current="page">News &amp; Events</a>
+<a href="contact.html" >Contact</a>
+
+</nav>
+</div>
+</header>
+
+<!-- MAIN HEADER -->
+
+<main>
+<section class="page-banner">
+<span class="pill">What's happening</span>
+<h1 class="page-title">News &amp; Events</h1>
+<p>Centre news, special celebrations, family feedback and important dates.</p>
+
+</section>
+
+
+<!-- START OF SMALL UPCOMING EVENTS SECTIONS -->
+
+<section class="section">
+<div class="container">
+<div class="heading">
+<h2>Upcoming events</h2>
+<p>Events upcoming 2026-2027.</p>
+</div>
+
+<div class="grid three">
+<article class="card">
+<span class="icon pink">🎃</span>
+<p class="event-date">28th October 2026</p>
+<h3>Halloween Celebration</h3>
+<p>A themed day with dress-up, seasonal crafts, music and age-appropriate games.</p>
+</article>
+
+<article class="card">
+<span class="icon green">🐮</span>
+<p class="event-date">10th December 2026</p>
+<h3>Farm Visit</h3>
+<p>A planned visit to discover farm animals. Free trip for all kids under 5, parents permission required.</p>
+</article>
+
+<article class="card">
+<span class="icon blue">🏰</span>
+<p class="event-date">21st January 2027</p>
+<h3>Bouncy Castle Fun</h3>
+<p>A special active-play session subject to age suitability, supervision and safety checks.</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- CALENDER ANNOUNCEMENTS SECTION -->
+
+<section class="section alt">
+<div class="container">
+<div class="heading">
+<h2>Calendar announcements</h2>
+<p>Closure, activity dates and reminders!.</p>
+</div>
+
+<article class="card">
+<p><span class="pill">Announcement</span><b>Term dates and centre closures</b></p>
+<p>Daycare is closed from 14th December 2026 till 5th January 2027. Reminder for acivities deadlines are approaching (8th December 2026)! Make sure you apply soon!!</p>
+<hr><p><span class="pill">Reminder</span> 
+<b>What to bring</b></p>
+<p>Spare clothes are always available incase of an emergency, as weather is getting colder ensure your child is dressed properly. For lunches, we offer sandwiches although parents are encouraged to pack a lunch for their child!</p>
+</article>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="heading">
+
+<!-- FEEDBACK SECTION -->
+
+<h2>Family feedback</h2>
+<p>Geniune published reviews from happy families.</p>
+</div>
+
+<div class="grid two">
+
+<article class="card">
+<h3>Parent review</h3>
+<p>“My child loves it here, staff are great at caring for the kids!.”</p>
+<p class="small">— Elizabeth Morgan</p>
+</article>
+
+<article class="card">
+<h3>Happy Guardian</h3>
+<p>“Staff are always pleasant when I drop off my child, plenty of fun activities for them.”</p>
+<p class="small">— Betty Cooper</p>
+</article>
+</div>
+
+<p class="notice" style="margin-top:22px">Please leave a review at any time! We appreciate the feedback and strive to meet all the parents needs!.</p>
+</div>
+</section>
+
+<!-- FOOTER SECTION -->
+
+</main>
+<footer class="site-footer"><strong>Belfast Mums and Tots</strong>
+<p>Where little minds grow and little stars shine!</p>
+<p>© 2026 Belfast Mums and Tots. All rights reserved.</p>
+</footer>
+
+
+
+
+<!-- ACCESSIBILITY BUTTON -->
+
+<div id="accessibility-widget">
+    <button id="accessibility-toggle" type="button"
+            aria-label="Open accessibility options"
+            aria-expanded="false">
+        ⚙️
+    </button>
+
+    <div id="accessibility-menu" hidden>
+        <h3>Accessibility</h3>
+
+        <div class="accessibility-option">
+            <span>Text size</span>
+            <div>
+                <button type="button" onclick="changeTextSize(-1)">A−</button>
+                <button type="button" onclick="resetTextSize()">A</button>
+                <button type="button" onclick="changeTextSize(1)">A+</button>
+            </div>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Dark mode</span>
+            <button type="button" onclick="toggleDarkMode()">🌙</button>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Read aloud</span>
+            <button type="button" onclick="readPage()">🔊 Read</button>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Reading controls</span>
+            <button type="button" onclick="pauseReading()">⏸</button>
+            <button type="button" onclick="stopReading()">⏹</button>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- JAVASCRIPT OF ACCESSIILITY MENU FOR DARK MODE, READER ETC -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.getElementById("accessibility-toggle");
+    const menu = document.getElementById("accessibility-menu");
+
+    toggle.addEventListener("click", function () {
+        menu.hidden = !menu.hidden;
+        toggle.setAttribute("aria-expanded", !menu.hidden);
+    });
+});
+
+function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+
+    localStorage.setItem(
+        "darkMode",
+        document.body.classList.contains("dark-mode") ? "enabled" : "disabled"
+    );
+}
+</script>
+
+
+
+<!-- JAVASCRIPT OF TEXT SCALE -->
+
+<script>
+let currentTextSize = Number(localStorage.getItem("textSize")) || 100;
+
+function applyTextSize() {
+    document.documentElement.style.fontSize = currentTextSize + "%";
+    localStorage.setItem("textSize", currentTextSize);
+}
+
+function changeTextSize(change) {
+    currentTextSize += change * 10;
+
+    if (currentTextSize > 130) currentTextSize = 130;
+    if (currentTextSize < 80) currentTextSize = 80;
+
+    applyTextSize();
+}
+
+function resetTextSize() {
+    currentTextSize = 100;
+    applyTextSize();
+}
+
+applyTextSize();
+</script>
+
+
+
+
+
+<!-- JAVASCRIPT OF READER -->
+
+<script>
+function readPage() {
+    if (!("speechSynthesis" in window)) {
+        alert("Sorry, your browser does not support Read Aloud.");
+        return;
+    }
+
+    // Stop any previous reading
+    window.speechSynthesis.cancel();
+
+    // Get the homepage text
+    const mainContent = document.querySelector("main");
+
+    if (!mainContent) return;
+
+    const textToRead = mainContent.innerText.trim();
+
+    if (!textToRead) return;
+
+    const speech = new SpeechSynthesisUtterance(textToRead);
+
+    speech.lang = "en-GB";
+    speech.rate = 0.9;
+    speech.pitch = 1;
+
+    window.speechSynthesis.speak(speech);
+}
+
+function pauseReading() {
+    if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.pause();
+    }
+}
+
+function stopReading() {
+    window.speechSynthesis.cancel();
+}
+</script>
+
+
+</body>
+
+</html>

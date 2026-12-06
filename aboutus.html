@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="description" content="About Us - Belfast Mums and Tots">
+
+<!-- TITLE -->
+
+<title>About Us | Belfast Mums and Tots</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheet.css"></head><body><header class="site-header"><div class="nav-wrap">
+
+<!-- ICON/ LOGO -->
+
+<a class="brand" href="index.html">Belfast Mums and Tots<small>Play • Learn • Grow</small></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" onclick="const n=document.getElementById('main-nav');const o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰ Menu</button>
+
+<!-- NAVIGATION BAR -->
+
+<nav class="nav-links" id="main-nav" aria-label="Main navigation">
+<a href="index.html" >Home</a>
+<a href="aboutus.html" aria-current="page">About Us</a>
+<a href="activities.html" >Activities</a>
+<a href="services.html" >Services</a>
+<a href="news.html" >News &amp; Events</a>
+<a href="contact.html" >Contact</a>
+
+</nav>
+</div>
+</header>
+
+<!-- MAIN HEADER FOR HOME PAGE -->
+
+<main>
+
+<section class="page-banner"><span class="pill">Our story</span>
+<h1 class="page-title">About Belfast Mums and Tots</h1>
+<p>A welcoming activity centre where pre-school children can explore, play and build confidence through age-appropriate experiences.</p>
+</section>
+
+<section class="section">
+<div class="container grid two">
+<article class="card">
+
+<!-- SECTION FOR MISSION AND VALUES OF THE WEBSITE -->
+
+<span class="icon pink">💗</span>
+<h2>Our mission</h2>
+<p>To provide a safe, caring and stimulating environment where every child is valued and encouraged to learn through play, movement, creativity and everyday experiences.</p>
+</article>
+
+<article class="card">
+<span class="icon blue">🌈</span>
+<h2>Our values</h2>
+
+<!-- LIST OF SAFETY, INCLUSION, LEANRING AND PARTNERSHIP -->
+
+<ul>
+<li><b>Safety:</b> children's wellbeing comes first.</li>
+<li><b>Inclusion:</b> respecting individual needs.</li>
+<li><b>Learning:</b> encouraging curiosity.</li>
+<li><b>Partnership:</b> working with families.</li>
+</ul>
+</article>
+</div>
+
+</section>
+<section class="section alt">
+<div class="container grid two"><div>
+
+<!-- HISTORY SECTION -->
+
+<h2>Our history</h2>
+<p>Belfast Mums and Tots was created to give local families a friendly place to access early-years activities and support.</p>
+<p class="notice">We founded our daycare in 2025 and are set on making families lives easier.</p>
+</div>
+
+<!-- FACILITIES SECTION -->
+
+<article class="card">
+<h2>Our facilities</h2>
+<ul><li>Indoor activity space</li>
+<li>Creative arts and crafts area</li>
+<li>Space for movement activities</li>
+<li>Age-appropriate play resources</li>
+<li>Quiet areas for supervised rest</li>
+<li>Outdoor or wet-play facilities, where available</li>
+</ul></article></div></section>
+
+<!-- FIND US SECTION -->
+
+<section class="section">
+<div class="container grid two"><div>
+<h2>Find us</h2><p>We are based in Belfast, Northern Ireland. Contact us for the full street address, directions and accessibility information.</p>
+<a class="btn" href="contact.html">Ask for directions</a></div>
+<article class="card"><span class="icon green">📍</span>
+<h3>Location information</h3>
+<p><b>Area:</b> Belfast, Northern Ireland</p>
+<p><b>Full address:</b> 22 Knockbreda Rd, Belfast BT6 0JA.</p>
+<p><b>Access:</b> Contact us about parking, public transport and access requirements.</p>
+</article></div></section></main>
+
+<!-- FOOTER SECTION -->
+
+<footer class="site-footer">
+<strong>Belfast Mums and Tots</strong>
+<p>Where little minds grow and little stars shine!</p>
+<p>© 2026 Belfast Mums and Tots. All rights reserved.</p>
+</footer>
+
+
+<!-- ACCESSIBILITY BUTTON -->
+
+<div id="accessibility-widget">
+    <button id="accessibility-toggle" type="button"
+            aria-label="Open accessibility options"
+            aria-expanded="false">
+        ⚙️
+    </button>
+
+    <div id="accessibility-menu" hidden>
+        <h3>Accessibility</h3>
+
+        <div class="accessibility-option">
+            <span>Text size</span>
+            <div>
+                <button type="button" onclick="changeTextSize(-1)">A−</button>
+                <button type="button" onclick="resetTextSize()">A</button>
+                <button type="button" onclick="changeTextSize(1)">A+</button>
+            </div>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Dark mode</span>
+            <button type="button" onclick="toggleDarkMode()">🌙</button>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Read aloud</span>
+            <button type="button" onclick="readPage()">🔊 Read</button>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Reading controls</span>
+            <button type="button" onclick="pauseReading()">⏸</button>
+            <button type="button" onclick="stopReading()">⏹</button>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- JAVASCRIPT OF ACCESSIILITY MENU FOR DARK MODE, READER ETC -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.getElementById("accessibility-toggle");
+    const menu = document.getElementById("accessibility-menu");
+
+    toggle.addEventListener("click", function () {
+        menu.hidden = !menu.hidden;
+        toggle.setAttribute("aria-expanded", !menu.hidden);
+    });
+});
+
+function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+
+    localStorage.setItem(
+        "darkMode",
+        document.body.classList.contains("dark-mode") ? "enabled" : "disabled"
+    );
+}
+</script>
+
+
+
+<!-- JAVASCRIPT FOR TEXT SCALE -->
+
+<script>
+let currentTextSize = Number(localStorage.getItem("textSize")) || 100;
+
+function applyTextSize() {
+    document.documentElement.style.fontSize = currentTextSize + "%";
+    localStorage.setItem("textSize", currentTextSize);
+}
+
+function changeTextSize(change) {
+    currentTextSize += change * 10;
+
+    if (currentTextSize > 130) currentTextSize = 130;
+    if (currentTextSize < 80) currentTextSize = 80;
+
+    applyTextSize();
+}
+
+function resetTextSize() {
+    currentTextSize = 100;
+    applyTextSize();
+}
+
+applyTextSize();
+</script>
+
+
+
+<!-- JAVASCRIPT FOR READER -->
+
+<script>
+function readPage() {
+    if (!("speechSynthesis" in window)) {
+        alert("Sorry, your browser does not support Read Aloud.");
+        return;
+    }
+
+    // Stop any previous reading
+    window.speechSynthesis.cancel();
+
+    // Get the homepage text
+    const mainContent = document.querySelector("main");
+
+    if (!mainContent) return;
+
+    const textToRead = mainContent.innerText.trim();
+
+    if (!textToRead) return;
+
+    const speech = new SpeechSynthesisUtterance(textToRead);
+
+    speech.lang = "en-GB";
+    speech.rate = 0.9;
+    speech.pitch = 1;
+
+    window.speechSynthesis.speak(speech);
+}
+
+function pauseReading() {
+    if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.pause();
+    }
+}
+
+function stopReading() {
+    window.speechSynthesis.cancel();
+}
+</script>
+
+
+
+</body>
+</html>

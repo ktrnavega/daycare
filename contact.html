@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Contact - Belfast Mums and Tots">
+
+<!-- TITLE -->
+
+<title>Contact | Belfast Mums and Tots</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheet.css">
+
+</head>
+
+<!-- ICON/LOGO -->
+
+<body>
+<header class="site-header">
+<div class="nav-wrap">
+<a class="brand" href="index.html">Belfast Mums and Tots<small>Play • Learn • Grow</small></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" onclick="const n=document.getElementById('main-nav');const o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰ Menu</button>
+
+<!-- NAVIGATION BAR -->
+
+<nav class="nav-links" id="main-nav" aria-label="Main navigation">
+<a href="index.html" >Home</a><a href="aboutus.html" >About Us</a>
+<a href="activities.html" >Activities</a>
+<a href="services.html" >Services</a>
+<a href="news.html" >News &amp; Events</a>
+<a href="contact.html" aria-current="page">Contact</a>
+
+</nav>
+</div>
+</header>
+
+<!-- MAIN HEADER -->
+
+<main>
+<section class="page-banner">
+<span class="pill">We'd love to hear from you</span>
+<h1 class="page-title">Contact Belfast Mums and Tots</h1>
+<p>Ask us about activities, age groups, services, availability or arranging a visit.</p>
+</section>
+
+<!-- CONTACT DETAILS -->
+
+<section class="section">
+<div class="container contact-layout">
+<aside class="card">
+<span class="icon pink">💌</span>
+<h2>Get in touch</h2>
+<div class="contact-line">📍 <b>Location</b>
+<br>Belfast, Northern Ireland<br>
+<span class="small">22 Knockbreda Rd, Belfast BT6 0JA.</span>
+</div>
+
+<div class="contact-line">☎️ <b>Telephone</b>
+<br><a href="tel:02891749316">028 9174 9316</a>
+<br><span class="small">Call us anytime!.</span>
+
+</div>
+
+<div class="contact-line">✉️ <b>Email</b>
+<br><a href="mailto:info@belfastmumsandtots.com">info@belfastmumsandtots.com</a>
+<br><span class="small">Feel free to email us about booking a service!.</span>
+
+</div>
+
+<!-- SPECIAL OFFERS -->
+
+<div class="notice"><b>Special offers</b>
+<br>First months worth of activities and services are 50% off! This offer expires on 31st December 2026. Happy New Year!!.</div>
+</aside>
+<section class="card">
+
+<!-- ENQUIRY FORM -->
+
+<h2>Send an enquiry</h2>
+<p>Complete the form below and we'll be happy to hear from you.</p>
+<form action="mailto:info@belfastmumsandtots.com" method="post" enctype="text/plain">
+<label for="name">Your name</label>
+<input id="name" name="Name" autocomplete="name" required>
+<label for="email">Email address</label>
+<input id="email" name="Email" type="email" autocomplete="email" required>
+<label for="phone">Phone number (optional)</label>
+<input id="phone" name="Phone" type="tel" autocomplete="tel">
+<label for="topic">Enquiry topic</label>
+<select id="topic" name="Topic">
+<option>Activities and age groups</option>
+<option>Services and facilities</option>
+<option>Availability and bookings</option>
+<option>Special offers</option>
+<option>Other enquiry</option>
+
+</select>
+<label for="message">Your message</label>
+<textarea id="message" name="Message" required></textarea>
+<p class="small">Please do not include sensitive medical or personal information about a child in this general enquiry form.</p>
+<button class="btn" type="submit">Send enquiry ✉</button>
+
+
+<!-- FOOTER SECTION -->
+
+</main>
+<footer class="site-footer"><strong>Belfast Mums and Tots</strong>
+<p>Where little minds grow and little stars shine!</p>
+<p>© 2026 Belfast Mums and Tots. All rights reserved.</p>
+</footer>
+
+
+
+<!-- ACCESSIBILITY BUTTON -->
+
+<div id="accessibility-widget">
+    <button id="accessibility-toggle" type="button"
+            aria-label="Open accessibility options"
+            aria-expanded="false">
+        ⚙️
+    </button>
+
+    <div id="accessibility-menu" hidden>
+        <h3>Accessibility</h3>
+
+        <div class="accessibility-option">
+            <span>Text size</span>
+            <div>
+                <button type="button" onclick="changeTextSize(-1)">A−</button>
+                <button type="button" onclick="resetTextSize()">A</button>
+                <button type="button" onclick="changeTextSize(1)">A+</button>
+            </div>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Dark mode</span>
+            <button type="button" onclick="toggleDarkMode()">🌙</button>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Read aloud</span>
+            <button type="button" onclick="readPage()">🔊 Read</button>
+        </div>
+
+        <div class="accessibility-option">
+            <span>Reading controls</span>
+            <button type="button" onclick="pauseReading()">⏸</button>
+            <button type="button" onclick="stopReading()">⏹</button>
+        </div>
+    </div>
+</div>
+
+
+
+
+<!-- JAVASCRIPT OF ACCESSIILITY MENU FOR DARK MODE, READER ETC -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.getElementById("accessibility-toggle");
+    const menu = document.getElementById("accessibility-menu");
+
+    toggle.addEventListener("click", function () {
+        menu.hidden = !menu.hidden;
+        toggle.setAttribute("aria-expanded", !menu.hidden);
+    });
+});
+
+function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+
+    localStorage.setItem(
+        "darkMode",
+        document.body.classList.contains("dark-mode") ? "enabled" : "disabled"
+    );
+}
+</script>
+
+
+
+
+<!-- JAVASCRIPT OF TEXT SCALE -->
+
+<script>
+let currentTextSize = Number(localStorage.getItem("textSize")) || 100;
+
+function applyTextSize() {
+    document.documentElement.style.fontSize = currentTextSize + "%";
+    localStorage.setItem("textSize", currentTextSize);
+}
+
+function changeTextSize(change) {
+    currentTextSize += change * 10;
+
+    if (currentTextSize > 130) currentTextSize = 130;
+    if (currentTextSize < 80) currentTextSize = 80;
+
+    applyTextSize();
+}
+
+function resetTextSize() {
+    currentTextSize = 100;
+    applyTextSize();
+}
+
+applyTextSize();
+</script>
+
+
+
+
+
+<!-- JAVASCRIPT OF READER -->
+
+<script>
+function readPage() {
+    if (!("speechSynthesis" in window)) {
+        alert("Sorry, your browser does not support Read Aloud.");
+        return;
+    }
+
+    // Stop any previous reading
+    window.speechSynthesis.cancel();
+
+    // Get the homepage text
+    const mainContent = document.querySelector("main");
+
+    if (!mainContent) return;
+
+    const textToRead = mainContent.innerText.trim();
+
+    if (!textToRead) return;
+
+    const speech = new SpeechSynthesisUtterance(textToRead);
+
+    speech.lang = "en-GB";
+    speech.rate = 0.9;
+    speech.pitch = 1;
+
+    window.speechSynthesis.speak(speech);
+}
+
+function pauseReading() {
+    if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.pause();
+    }
+}
+
+function stopReading() {
+    window.speechSynthesis.cancel();
+}
+</script>
+
+
+
+
+</body>
+
+</html>
