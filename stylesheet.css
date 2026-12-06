@@ -443,3 +443,77 @@ body.dark-mode .nav-links a[aria-current="page"] {
         bottom: 12px;
     }
 }
+
+
+
+/* DARK MODE - FIX NOTICE BUBBLES */
+
+body.dark-mode .notice {
+    background-color: #594719;
+    color: #ffffff;
+    border-color: #d6ad50;
+}
+
+/* DARK MODE - FIX CARDS AND PROFILE BOXES */
+
+body.dark-mode .card {
+    background-color: #383238;
+    color: #ffffff;
+    border-color: #66545f;
+}
+
+/* DARK MODE - MAKE CARD TEXT READABLE */
+
+body.dark-mode .card h2,
+body.dark-mode .card h3,
+body.dark-mode .card p,
+body.dark-mode .card li,
+body.dark-mode .card b,
+body.dark-mode .card strong {
+    color: #ffffff;
+}
+
+/* DARK MODE - FIX TEXT INSIDE NOTICE BUBBLES */
+
+body.dark-mode .notice p,
+body.dark-mode .notice span,
+body.dark-mode .notice b,
+body.dark-mode .notice strong {
+    color: #ffffff;
+}
+
+
+
+
+
+/* DARK MODE - MEET OUR TEAM SECTION */
+
+body.dark-mode .team-section .team-card {
+    background-color: #383238;
+    color: #ffffff;
+    border: 1px solid #66545f;
+}
+
+/* Staff names */
+body.dark-mode .team-section .team-card h3 {
+    color: #ffffff;
+}
+
+/* Staff job titles */
+body.dark-mode .team-section .team-card h4 {
+    color: #f0c6d5;
+}
+
+/* Staff descriptions */
+body.dark-mode .team-section .team-card p {
+    color: #ffffff;
+}
+
+/* Staff information area */
+body.dark-mode .team-section .team-info {
+    background-color: #383238;
+    color: #ffffff;
+}
+
+
+
