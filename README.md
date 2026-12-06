@@ -1,2 +1,2 @@
 # daycare
-daycare centre
+daycare centre based in Belfast for mums and their kids.
